@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+
+# Env
+.env
+
+# Misc
+.DS_Store
+.uvicorn.pid

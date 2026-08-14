@@ -1,0 +1,37 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+# SQLite
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+
+# Env
+.env
+
+# Node
+node_modules/
+.next/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Process files
+*.pid
+
+# Runtime logs
+*.log
+
+# Uploads (kept outside any web-served directory)
+backend/uploads/
+
+# Docs
+API.md
+AGENTS.md
+TASKS.md
+CLAUDE.md
+LAYOUT.md

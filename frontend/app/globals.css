@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-sidebar: #121212;
+  --color-surface-chat: #181818;
+  --color-surface-header: #1f1f1f;
+  --color-surface-hover: #1f1f1f;
+  --color-surface-active: #2a2a2a;
+  --color-surface-input: #2a2a2a;
+  --color-bubble-incoming: #2a2a2a;
+  --color-bubble-outgoing: #2c6bed;
+  --color-border-panel: #2a2a2a;
+  --color-ink-primary: #e6e6e6;
+  --color-ink-secondary: #a3a3a3;
+  --color-ink-muted: #717171;
+  --color-ink-link: #5b8cff;
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "SF Pro Text", Inter, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--color-surface-sidebar);
+  color: var(--color-ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #4a4a4a;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::selection {
+  background: rgba(44, 107, 237, 0.4);
+}
